@@ -1,6 +1,8 @@
 # Gym Log v4 Lab
 
-Private laptop preview for v4.0.0-alpha.1.
+Private laptop preview for v4.0.0-alpha.2.
+
+Tap a ? button for a short explanation of the current section.
 
 ## Try the three v4 flows
 
