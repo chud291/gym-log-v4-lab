@@ -1,6 +1,6 @@
 # Gym Log v4 Lab
 
-Gym Log v4.0.0-alpha.3 is available on [GitHub Pages](https://chud291.github.io/gym-log-v4-lab/).
+Gym Log v4.0.0-alpha.4 is available on [GitHub Pages](https://chud291.github.io/gym-log-v4-lab/).
 
 Tap a ? button for a short explanation of the current section.
 
